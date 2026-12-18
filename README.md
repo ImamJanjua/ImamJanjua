@@ -2,7 +2,7 @@
 
 Automation & AI Engineer – ich baue Automatisierungen und KI-Systeme, die im Produktivbetrieb laufen.
 
-Der Großteil meiner Arbeit entsteht für Arbeitgeber und Kunden und ist nicht öffentlich. Hier zeige ich eine Auswahl eigener und kleinerer Kundenprojekte, an denen man meine Arbeitsweise nachvollziehen kann.
+Der Großteil meiner Arbeit entsteht für Arbeitgeber und Kunden und ist nicht öffentlich. Hier zeige ich eine Auswahl eigener und kleinerer Beispiel Projekte
 
 ### Was ich mitbringe
 
